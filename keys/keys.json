@@ -1,0 +1,28 @@
+{
+  "$schema": "https://furchainlabs.github.io/protocol/v1/keys.schema.json",
+  "version": 1,
+  "current": {
+    "sigKid": "sig-2026-02",
+    "encKid": "enc-2026-02"
+  },
+  "keys": [
+    {
+      "kid": "sig-2026-02",
+      "use": "sig",
+      "alg": "Ed25519",
+      "publicKey": "GMmjWWAUehCtfnOhJwPXrJhgtCNlkV8aNGQeaYeDmPg",
+      "fingerprint": "sha256:a2d6c05c34987e9f7e9bf1ac1d63394f8e4c734d22e0fbe1492726651da53dd1",
+      "status": "active",
+      "created": "2026-02-14T06:19:56.648Z"
+    },
+    {
+      "kid": "enc-2026-02",
+      "use": "enc",
+      "alg": "X25519",
+      "publicKey": "rj_7V13AXh-_ezVyYGl_TZbEuVs7IQjfK-X5Zc370xY",
+      "fingerprint": "sha256:14d6fe7d7c48685502ad978c1fc38da49602bebc01ab3fd1b1f09663d7471079",
+      "status": "active",
+      "created": "2026-02-14T06:19:56.648Z"
+    }
+  ]
+}

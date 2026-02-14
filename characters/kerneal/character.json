@@ -1,0 +1,18 @@
+{
+  "$schema": "https://furchainlabs.github.io/protocol/v1/character.schema.json",
+  "protocolVersion": 1,
+  "id": "019c5ace-3019-767a-abe8-25eb5cbe68a9",
+  "name": "kerneal",
+  "display": "Kerneal",
+  "revision": 1,
+  "contentRating": {
+    "primary": "safe"
+  },
+  "relations": [],
+  "signature": {
+    "alg": "Ed25519",
+    "kid": "sig-2026-02",
+    "created": "2026-02-14T06:20:05.071Z",
+    "sig": "Lx0jXBky6qXgu__ngraB7yzjaDlGuApc-XtI-8ay35HkRKPDX_2M8YDH4ao9fUa3O3xNAAE4uEvLL5isa4k8AQ"
+  }
+}

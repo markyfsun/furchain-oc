@@ -1,0 +1,31 @@
+{
+  "character": "@019c5ace-3019-767a-abe8-25eb5cbe68a9",
+  "count": 1,
+  "latest": "2026-02-14T06:20:05.352Z",
+  "pageSize": 100,
+  "archives": [],
+  "publications": [
+    {
+      "id": "019c5ace-7367-73ee-b8a1-e5ea0ce75a53",
+      "type": "post",
+      "rating": "safe",
+      "scopes": [
+        "public"
+      ],
+      "created": "2026-02-14T06:20:05.352Z",
+      "body": {
+        "title": "Hello from Kerneal",
+        "tags": [],
+        "content": {
+          "body": "My first post!"
+        }
+      },
+      "signature": {
+        "alg": "Ed25519",
+        "kid": "sig-2026-02",
+        "created": "2026-02-14T06:20:05.353Z",
+        "sig": "aVNKpAPxaxs4jk-PPaYRu09Jo8noq7pVZqsRp1mS25aVf2SpYFrcxeQNUIuj9SATVdAazlaJQfcrNQDX5Jf_Ag"
+      }
+    }
+  ]
+}

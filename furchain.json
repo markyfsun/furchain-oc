@@ -1,0 +1,16 @@
+{
+  "$schema": "https://furchainlabs.github.io/protocol/v1/furchain.schema.json",
+  "version": 1,
+  "id": "019c5ace-3019-767a-abe8-23439c35f3fb",
+  "owner": "markyfsun",
+  "defaultBranch": "main",
+  "keys": "keys/keys.json",
+  "characters": [
+    {
+      "id": "019c5ace-3019-767a-abe8-25eb5cbe68a9",
+      "name": "kerneal",
+      "display": "Kerneal",
+      "path": "characters/kerneal"
+    }
+  ]
+}
